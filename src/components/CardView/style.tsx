@@ -1,0 +1,62 @@
+import {StyleSheet} from 'react-native'
+
+export const styles = StyleSheet.create({
+    imageContainer: {
+        flex:1,
+        width: "100%",
+        //height: "100%",
+        overflow:"hidden",
+        borderRadius: 8,
+    
+    },
+
+    logoContainer:{
+        alignItems:"center",
+        justifyContent:"center",
+        width:"100%",
+        height: 200,
+        resizeMode:"contain",
+
+    },
+
+    imageLogo:{
+        flex:1,
+        width: "65%",
+        resizeMode: "contain",
+    },
+
+    carBrand: {
+        color: "#fff",
+        fontWeight:"400",
+        fontSize: 18,
+        fontStyle: "italic"
+    },
+
+    carName:{
+         color: "#fff",
+        fontWeight:"bold",
+        fontSize: 20,
+        textAlign:"center"
+    },
+
+    image: {
+        width: "100%",      // Mantenha a largura para ocupar o espaço horizontal
+        height: 250,        // Defina uma ALTURA FIXA (ajuste este valor como preferir)
+        resizeMode: 'contain', // <-- A PROPRIEDADE MAIS IMPORTANTE
+        marginBottom: 10,
+    },
+    
+    priceLabelContainer: {
+        flexDirection: "row",
+        justifyContent: "space-around",
+        paddingBottom: 10,
+        alignItems: "center",
+        marginTop: 10,
+    },
+
+    priceLabel: {
+        color: "#fff",
+        fontSize: 22,
+    },
+
+})
